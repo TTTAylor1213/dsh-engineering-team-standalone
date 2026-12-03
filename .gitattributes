@@ -1,0 +1,7 @@
+# The V0.3 client embeds the CSS text verbatim.
+plugin/src/client/** text eol=lf
+plugin/src/client/*.png binary
+plugin/locale/*.json text eol=lf
+plugin/icon.svg text eol=lf
+/AGENTS.md export-ignore
+/verification export-ignore
