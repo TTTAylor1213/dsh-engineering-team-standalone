@@ -19,9 +19,14 @@
 
 已验证环境：**Windows · DSH Desktop `0.2.2-rc.5` · Node.js 24**。要使用 Codex 职位，请先登录 Codex CLI，并确保 Desktop 能找到 `codex.exe`。
 
-1. 从 [v0.3.2 下载页](https://github.com/TTTAylor1213/dsh-engineering-team-standalone/releases/tag/v0.3.2) 下载预构建的目录安装包，解压到固定位置，在其中的 `plugin` 目录运行 `npm ci`。
-2. 在 Desktop 打开 **插件 → 添加插件**，填入该 `plugin` 目录的绝对路径并启用。已装过同名插件时，先停用旧版。
-3. 打开 **团队**，发送 `@dev 请回复「已就绪」`。看到该成员回复，就完成了第一次点名。
+1. 从 [v0.3.2 下载页](https://github.com/TTTAylor1213/dsh-engineering-team-standalone/releases/tag/v0.3.2) 下载标准插件包 `local-dsh-engineering-team-0.3.2.tgz` 和同名 `.sha256` 文件，核对校验值。首次安装请先打开 Desktop 一次；如果之前按目录安装过同名插件，先移除旧安装，再退出 Desktop。
+2. 在下载目录执行以下命令，无需解压或编译：
+
+   ```sh
+   dsh plugin --profile desktop add ./local-dsh-engineering-team-0.3.2.tgz
+   ```
+
+3. 重开 Desktop，打开 **团队**，发送 `@dev 请回复「已就绪」`。看到该成员回复，就完成了第一次点名。使用目录安装 ZIP 的步骤见[安装指南](plugin/README.md)。
 
 从源码使用时，在仓库的 `plugin` 目录运行：
 

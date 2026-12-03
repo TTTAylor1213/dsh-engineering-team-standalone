@@ -2,9 +2,9 @@
 
 客户端 `lib/client.js` 内嵌 [Tabler Icons v3.34.1](https://github.com/tabler/tabler-icons/tree/v3.34.1/icons) 的 12 枚 SVG 图标。路径取自上游提交 `e8fcec66034d15fa893d4d3c740e584f8518ed44`，在 `src/client/icons.tsx` 以 React 组件渲染。下文保留 [上游 MIT 许可证](https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/LICENSE) 原文。
 
-DSH、Cordis、React 和 Zod 保持外部引用。ZIP 无 `node_modules` 或原生 CLI。`npm ci` 按 `package-lock.json` 获取依赖，各依赖沿用各自的许可。
+插件运行时使用 DSH 提供的 Host peer 和客户端 React。目录安装或源码构建使用 `npm ci` 读取 `package-lock.json`。各依赖沿用各自的许可，原生 CLI 由使用者分别安装。
 
-内置 `src/client/avatars.png` 是项目使用 ImageGen 生成并裁切的头像图集，构建时内嵌为数据 URI。`icon.svg` 沿用项目早期的插件标识。参考图和用户上传的头像不随此 ZIP 分发。
+内置 `src/client/avatars.png` 是项目使用 ImageGen 生成并裁切的头像图集，构建时内嵌为数据 URI。`icon.svg` 沿用项目早期的插件标识。参考图和用户上传的头像不随插件分发。
 
 ## Tabler Icons v3.34.1
 

@@ -4,9 +4,17 @@
 
 ## 安装
 
-从 Assets 下载 `dsh-engineering-team-0.3.2.zip`，用附件 `dsh-engineering-team-0.3.2.zip.sha256` 校验。解压后在 `plugin` 目录用 Node.js 24 运行 `npm ci`，到 Windows DSH Desktop `0.2.2-rc.5` 的「插件 → 添加插件」填入该目录的绝对路径。详细步骤见 ZIP 内的 `plugin/README.md`。
+**推荐：标准 DSH 插件包。** 从 Assets 下载 `local-dsh-engineering-team-0.3.2.tgz`，核对同名 `.sha256` 文件。先启动过一次 Windows DSH Desktop `0.2.2-rc.5` 以初始化配置。若已按目录安装同名插件，先移除旧安装。退出 Desktop，在下载目录运行：
+
+```sh
+dsh plugin --profile desktop add ./local-dsh-engineering-team-0.3.2.tgz
+```
+
+重开 Desktop 即可使用。原目录安装包 `dsh-engineering-team-0.3.2.zip` 仍可下载：解压后在 `plugin` 目录用 Node.js 24 运行 `npm ci`，再从 Desktop 的「插件 → 添加插件」添加该目录。GitHub 自动生成的 Source code 对应首次发布的标签；标准包是在该版本上补充宿主依赖声明后打包的。
 
 ## 验证范围
+
+标准包已由 DSH CLI 在隔离的 Desktop 配置中安装并注册，用户随后确认桌面验证没有问题。
 
 在 Windows DSH Desktop 上，原图标版 `0.3.2` 已实测：从群聊点名可获得 Codex 回复；成员调用工具后，完整重启 Desktop 仍能在原线程续聊；审批选择「允许一次」后文件写入，选择「拒绝」后文件未创建。
 
